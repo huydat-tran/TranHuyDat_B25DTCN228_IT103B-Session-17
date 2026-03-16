@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chuẩn bị Tết</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-light">
+    <div class="container mt-5 d-flex justify-content-center">
+      <div class="card shadow" style="width: 420px">
+        <!-- Header -->
+        <div class="card-header text-center bg-danger text-white">
+          <h4 class="mb-0">Chuẩn bị Tết Nguyên Đán</h4>
+          <small>Danh sách việc cần làm</small>
+        </div>
+
+        <!-- Todo list -->
+        <div class="p-3 bg-warning-subtle">
+          <div class="row g-2">
+            <div class="col-9">
+              <input
+                id="todoInput"
+                type="text"
+                class="form-control"
+                placeholder="Nhập công việc mới..."
+              />
+
+              <small id="error-input" class="text-danger"></small>
+            </div>
+
+            <div class="col-3">
+              <button id="btnAdd" class="btn btn-warning w-100">Thêm</button>
+            </div>
+          </div>
+        </div>
+
+        <ul id="todoList" class="list-group list-group-flush"></ul>
+
+        <!-- Footer -->
+        <div class="card-footer text-center text-muted">
+          Đã lưu vào localStorage lần đầu tiên • Refresh trang để kiểm tra
+        </div>
+      </div>
+    </div>
+    <script src="dangcap.js"></script>
+  </body>
+</html>
